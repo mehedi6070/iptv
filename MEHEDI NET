@@ -4,7 +4,7 @@ https://tvsen6.aynaott.com/da6WMXAk/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 ,Gazi TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
 #EXTINF:-1 ,T Sports
-https://tvsen5.aynaott.com/TnMn5kZz8aLm/tracks-v1a1/mono.ts.m3u8
+http://livetv.akr4m.com:8080/bdtv/restrem/2.m3u8
 #EXTINF:-1 ,DBC News HD
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 #EXTINF:-1 ,ATN Bangla
@@ -52,7 +52,7 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
 #EXTINF:-1 ,RAJDHANI TV HD
 https://drk6xq0vhn.gpcdn.net/live/rajdhani_tv/index.m3u8
 #EXTINF:-1 ,Ananda TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/anandatv.stream/tracks-v1a1/mono.m3u8
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 ,Ekushey TV
 https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 ,global-tv
@@ -67,6 +67,8 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 #EXTINF:-1 ,Star News
 https://iptvlive.ahmed-bd-org.workers.dev/star-news-1/index.m3u8
+#EXTINF:-1 , Pogo
+https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8
 #EXTINF:-1 ,Bangla Plus
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 ,Star Jalsha HD
@@ -81,12 +83,14 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
 https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/2500.m3u8
 #EXTINF:-1 ,Sony Aath
 https://stream.ottplus.live/live/sony_aath_abr/live/sony_aath_720/chunks.m3u8
+#EXTINF:-1 ,ZB Cinema
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 ,Enter 10 Bangla
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
 #EXTINF:-1 ,Star Plus HD
-https://bold-sky-a350.tasinazad234.workers.dev/stream/starsplus/playlist.m3u8?expires=1791132162&sig=uuFJ5Veo4yBJCFVWjHQXc8pSwFBiagZXAiBNT78Gkk4
+http://202.70.146.135:8000/play/a009/index.m3u8
 #EXTINF:-1 ,Colors HD
-https://bold-sky-a350.tasinazad234.workers.dev/stream/colorshd/playlist.m3u8?expires=1791440269&sig=J3O3Gmhxa4tcnN84RxJXXBzrqBBg1yoO3yWGQS7eVYM
+http://202.70.146.135:8000/play/a00b/index.m3u8
 #EXTINF:-1 ,Sony Max FHD
 https://drk6xq0vhn.gpcdn.net/live/sony_max_sd_abr/index.m3u8
 #EXTINF:-1 ,Star Gold
@@ -95,8 +99,8 @@ http://livetv.akr4m.com:8080/bdtv/restrem/45.m3u8
 http://202.70.146.135:8000/play/a04n/index.m3u8
 #EXTINF:-1 ,Zee Cinema HD
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
-#EXTINF:-1 ,Star Movies Select HD
-https://rangdhonu-proxy.tasinazad2009.workers.dev/stream/starmovies/playlist.m3u8?expires=1792051435&sig=INfuIZw_jWuqG0uuEB1ov2NWEFyjLwK684VbcUJO3tY
+#EXTINF:-1 ,Star Gold Selected
+http://202.70.146.135:8000/play/a068/index.m3u8
 #EXTINF:-1 ,B4U Movies
 https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 ,Sheemaroo Bollywood
@@ -141,7 +145,7 @@ https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 #EXTINF:-1 ,Amar Bangla
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8
-#EXTINF:-1 ,Star Sports 2
-https://tvsen5.aynascope.net/cXPB2LKkErN9/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 ,A Sports HD
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 ,Goldmines
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
